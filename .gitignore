@@ -1,0 +1,31 @@
+# Virtual Environment
+myenv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Logs
+logs/
+
+# Outputs
+outputs/
+
+# Temporary files
+*.tmp
